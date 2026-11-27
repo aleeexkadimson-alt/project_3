@@ -70,16 +70,6 @@ def show_register():
     foto = Label(window,image = photo)
     foto.place(x=855,y =0)
 
-
-
-
-
-
-
-
-
-
-
     mystat = Label(window,text= "Mystat",fg = "purple", font = ("Arial", 30 , "bold"))
     mystat.place(x=20, y = 20)
 
@@ -89,6 +79,7 @@ def show_register():
     login_entry = Entry(window,fg="gray", width = 20, font=("Arial", 20,"bold"))
     login_entry.insert(0,"Login*")
     login_entry.place(x=300,y=350)
+
     def clear_login(window):
         if login_entry.get() == "Login*":
             login_entry.delete(0,END)
@@ -101,19 +92,7 @@ def show_register():
 
     login_btn = Button(window,text = "Login",bg="purple",fg ="white", width = 10, font=("Arial", 25,"bold"), command= login)
     login_btn.place(x= 340, y = 550)
-
-
-
-
-
-
-
-
-
-
-
-
-
+\
 
 show_register()
 mainloop()
